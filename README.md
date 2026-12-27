@@ -1,5 +1,7 @@
 # Conneskills — plugin para Claude Code
 
+> **The service is not available today.** The Conneskills service this plugin connects to is not available, so installing or using it will fail. There is no date for its return.
+
 Conecta Claude Code con seis superficies gobernadas de Conneskills:
 **Knowledge**, **Connectors**, **Code**, **Memory**, **Planning** e **Insights**. Cada una es
 un recurso MCP independiente con su propio consentimiento OAuth, así que
